@@ -32,7 +32,7 @@
     "libvips": "^0.0.2",
     "pump": "^3.0.0",
     "run-sequence": "^2.2.1",
-    "sharp": "^0.20.2"
+    "sharp": "^0.32.6"
   },
   "scripts": {
     "build": "gulp build",
@@ -43,7 +43,7 @@
   },
   "dependencies": {
     "bootstrap": "^4.1.1",
-    "jquery": "^3.3.1",
+    "jquery": "^3.5.0",
     "picturefill": "^3.0.2",
     "popper.js": "^1.14.3"
   }
